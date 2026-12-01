@@ -1,10 +1,3 @@
-// ============================================================================
-// System: Automated Audio Event Dispatcher Matrix
-// Component: SceneAudioTrigger.cs
-// Architect: Magda Liezel Goosen
-// Description: Monitors active scene levels to scale volumes or switch tracks.
-// ============================================================================
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
